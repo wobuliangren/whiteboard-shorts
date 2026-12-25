@@ -1,0 +1,68 @@
+{
+ "hook": "TWICE A DAY?",
+ "duration": 54.733,
+ "audio": "voice.wav",
+ "endcard": [
+  "Pillow and Particles",
+  "More slow science for sleep",
+  "AI voice and animation"
+ ],
+ "scenes": [
+  {
+   "dur": 6.85,
+   "subtitle": "The Moon pulls the ocean twice a day. But why twice, and not once?"
+  },
+  {
+   "dur": 8.5,
+   "subtitle": "Gravity pulls the water nearest the Moon toward it, so the sea bulges out on that side."
+  },
+  {
+   "dur": 11.175,
+   "subtitle": "Here is the strange part. The far side bulges too, because the Moon pulls the solid Earth away from that water."
+  },
+  {
+   "dur": 7.95,
+   "subtitle": "So Earth wears two ocean bulges, one facing the Moon, one facing away."
+  },
+  {
+   "dur": 10.7,
+   "subtitle": "As Earth spins once a day, your coast passes through both bulges. That is two high tides, every single day."
+  },
+  {
+   "dur": 8.575,
+   "subtitle": "The Moon is not lifting the sea twice. It shapes two bulges, and we rotate through them."
+  },
+  {
+   "dur": 3.75,
+   "subtitle": ""
+  }
+ ],
+ "background": [
+  "stars",
+  "sea"
+ ],
+ "push_in": 0.03,
+ "elements": [
+  {
+   "type": "star",
+   "x": 150,
+   "y": 360,
+   "scale": 62,
+   "start": 0.8,
+   "dur": 1.4,
+   "color": "accent"
+  },
+  {
+   "type": "star",
+   "x": 255,
+   "y": 275,
+   "scale": 44,
+   "start": 1.6,
+   "dur": 1.2,
+   "color": "accent2"
+  }
+ ],
+ "sfx": {
+  "enabled": false
+ }
+}

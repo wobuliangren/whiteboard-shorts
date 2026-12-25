@@ -1,0 +1,86 @@
+{
+ "scene": "elements",
+ "hook": "WHY TWICE A DAY?",
+ "duration": 55,
+ "audio": "voice.wav",
+ "theme": "neon",
+ "endcard": [
+  "Pillow and Particles",
+  "More slow science for sleep",
+  "AI voice and animation"
+ ],
+ "scenes": [
+  {
+   "dur": 6.613,
+   "subtitle": "The Moon pulls the ocean twice a day."
+  },
+  {
+   "dur": 4.96,
+   "subtitle": "But why twice, and not once?"
+  },
+  {
+   "dur": 7.44,
+   "subtitle": "Gravity pulls the water nearest the Moon toward it."
+  },
+  {
+   "dur": 13.226,
+   "subtitle": "The far side bulges too, because the Moon pulls the solid Earth away from that water."
+  },
+  {
+   "dur": 7.44,
+   "subtitle": "As Earth spins, your coast passes through both bulges."
+  },
+  {
+   "dur": 11.573,
+   "subtitle": "At night, while you sleep, the tide keeps its slow rhythm under the stars."
+  },
+  {
+   "dur": 3.75,
+   "subtitle": ""
+  }
+ ],
+ "elements": [
+  {
+   "type": "moon",
+   "x": 540,
+   "y": 880,
+   "scale": 360,
+   "start": 0.4,
+   "dur": 2.2,
+   "color": "ink"
+  },
+  {
+   "type": "boat",
+   "x": 330,
+   "y": 900,
+   "scale": 270,
+   "start": 1.6,
+   "dur": 2.2,
+   "color": "accent2"
+  },
+  {
+   "type": "star",
+   "x": 750,
+   "y": 900,
+   "scale": 270,
+   "start": 40.077,
+   "dur": 2.2,
+   "color": "ink"
+  },
+  {
+   "type": "person_sleep",
+   "x": 540,
+   "y": 880,
+   "scale": 360,
+   "start": 41.277,
+   "dur": 2.2,
+   "color": "accent2"
+  }
+ ],
+ "pen": true,
+ "push_in": 0.04,
+ "sfx": {
+  "enabled": true,
+  "sleep_mode": true
+ }
+}

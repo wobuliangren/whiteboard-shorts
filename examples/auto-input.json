@@ -1,0 +1,12 @@
+{
+ "hook": "WHY TWICE A DAY?",
+ "duration": 55,
+ "audio": "voice.wav",
+ "theme": "neon",
+ "endcard": ["Pillow and Particles", "More slow science for sleep", "AI voice and animation"],
+ "paragraphs": [
+  "The Moon pulls the ocean twice a day. But why twice, and not once? Gravity pulls the water nearest the Moon toward it.",
+  "The far side bulges too, because the Moon pulls the solid Earth away from that water. As Earth spins, your coast passes through both bulges.",
+  "At night, while you sleep, the tide keeps its slow rhythm under the stars."
+ ]
+}

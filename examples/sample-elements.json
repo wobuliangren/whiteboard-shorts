@@ -1,0 +1,152 @@
+{
+ "scene": "elements",
+ "hook": "ELEMENT LIBRARY",
+ "duration": 20,
+ "audio": "voice.wav",
+ "pen": true,
+ "push_in": 0.04,
+ "sfx": {
+  "enabled": true,
+  "sleep_mode": false
+ },
+ "endcard": [
+  "Whiteboard Shorts",
+  "Element library V2",
+  "AI voice and animation"
+ ],
+ "scenes": [
+  {
+   "dur": 6,
+   "subtitle": "People, houses, boats and trees, all parametric strokes."
+  },
+  {
+   "dur": 6,
+   "subtitle": "Animals, books, clocks and map routes too."
+  },
+  {
+   "dur": 4.25,
+   "subtitle": "Same storyboard, eight switchable styles."
+  },
+  {
+   "dur": 3.75,
+   "subtitle": ""
+  }
+ ],
+ "elements": [
+  {
+   "type": "person_stand",
+   "x": 210,
+   "y": 760,
+   "scale": 190,
+   "start": 0.3,
+   "dur": 1.6,
+   "until": 6.0
+  },
+  {
+   "type": "house",
+   "x": 560,
+   "y": 740,
+   "scale": 210,
+   "start": 1.2,
+   "dur": 1.8,
+   "color": "accent2",
+   "until": 6.0
+  },
+  {
+   "type": "tree",
+   "x": 880,
+   "y": 730,
+   "scale": 190,
+   "start": 2.2,
+   "dur": 1.6,
+   "until": 6.0
+  },
+  {
+   "type": "boat",
+   "x": 330,
+   "y": 1180,
+   "scale": 230,
+   "start": 3.2,
+   "dur": 1.8,
+   "color": "accent",
+   "until": 6.0
+  },
+  {
+   "type": "sun",
+   "x": 860,
+   "y": 420,
+   "scale": 130,
+   "start": 0.6,
+   "dur": 1.4,
+   "color": "accent",
+   "until": 6.0
+  },
+  {
+   "type": "cat",
+   "x": 210,
+   "y": 820,
+   "scale": 170,
+   "start": 6.3,
+   "dur": 1.5,
+   "until": 12.0
+  },
+  {
+   "type": "dog",
+   "x": 540,
+   "y": 820,
+   "scale": 180,
+   "start": 7.2,
+   "dur": 1.5,
+   "color": "accent2",
+   "until": 12.0
+  },
+  {
+   "type": "bird",
+   "x": 860,
+   "y": 780,
+   "scale": 160,
+   "start": 8.1,
+   "dur": 1.5,
+   "until": 12.0
+  },
+  {
+   "type": "book",
+   "x": 300,
+   "y": 1220,
+   "scale": 180,
+   "start": 9.0,
+   "dur": 1.5,
+   "color": "accent",
+   "until": 12.0
+  },
+  {
+   "type": "clock",
+   "x": 720,
+   "y": 1220,
+   "scale": 180,
+   "start": 9.8,
+   "dur": 1.5,
+   "until": 12.0
+  },
+  {
+   "type": "map_route",
+   "x": 540,
+   "y": 920,
+   "scale": 330,
+   "start": 12.3,
+   "dur": 2.4,
+   "color": "accent",
+   "until": 16.25
+  },
+  {
+   "type": "person_sleep",
+   "x": 540,
+   "y": 1280,
+   "scale": 260,
+   "start": 13.2,
+   "dur": 2.0,
+   "color": "accent2",
+   "until": 16.25
+  }
+ ]
+}

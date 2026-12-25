@@ -1,0 +1,30 @@
+{
+ "scene": "teaser",
+ "hook": "OLDER THAN DINOSAURS?",
+ "duration": 57.5,
+ "cover": "cover.jpg",
+ "audio": "voice.wav",
+ "endcard": [
+  "Full story tonight",
+  "Pillow and Particles",
+  "AI voice and animation"
+ ],
+ "scenes": [
+  {
+   "dur": 5.66,
+   "subtitle": "Imagine, for a moment, a small stone resting in the palm of your hand."
+  },
+  {
+   "dur": 9.34,
+   "subtitle": "It might be a pebble you picked up on a walk and never quite put down."
+  },
+  {
+   "dur": 6.14,
+   "subtitle": "Or it might be something clearer, a point of quartz from a shop shelf."
+  },
+  {
+   "dur": 33.36,
+   "subtitle": "Some crystals began growing before dinosaurs walked the Earth."
+  }
+ ]
+}

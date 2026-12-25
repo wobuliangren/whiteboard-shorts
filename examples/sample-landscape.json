@@ -1,0 +1,132 @@
+{
+ "landscape": true,
+ "scene": "elements",
+ "theme": "blackboard",
+ "hook": "A ROOM INSIDE?",
+ "duration": 60.0,
+ "audio": "voice.wav",
+ "transition": "page",
+ "background": [
+  "depth",
+  "stars",
+  "ground"
+ ],
+ "endcard": [
+  "The Sleeping Past",
+  "More history for sleep",
+  "AI voice and animation"
+ ],
+ "scenes": [
+  {
+   "dur": 8.5,
+   "chapter": "Chapter 1 \u00b7 The Cold House",
+   "subtitle": "Why did medieval beds have curtains? Not for decoration. For survival."
+  },
+  {
+   "dur": 10.0,
+   "subtitle": "A great house was cold. Stone walls, open fires, and winter air creeping through every crack."
+  },
+  {
+   "dur": 10.0,
+   "chapter": "Chapter 2 \u00b7 A Room Inside the Room",
+   "subtitle": "So the bed became a room inside the room. Thick curtains trapped your body heat around you all night."
+  },
+  {
+   "dur": 9.0,
+   "subtitle": "They also blocked the draft, the candlelight, and the eyes of servants sleeping nearby."
+  },
+  {
+   "dur": 10.5,
+   "chapter": "Chapter 3 \u00b7 Cloth Was Insulation",
+   "subtitle": "In a world without central heating, cloth was insulation. The curtain was the wall that kept you warm."
+  },
+  {
+   "dur": 8.5,
+   "subtitle": "A medieval bed was not furniture. It was the warmest room in the house."
+  },
+  {
+   "dur": 3.5,
+   "subtitle": ""
+  }
+ ],
+ "elements": [
+  {
+   "type": "moon",
+   "x": 1700,
+   "y": 210,
+   "scale": 95,
+   "start": 0.5,
+   "dur": 1.6,
+   "color": "accent"
+  },
+  {
+   "type": "house",
+   "x": 480,
+   "y": 470,
+   "scale": 300,
+   "start": 1.0,
+   "dur": 2.6
+  },
+  {
+   "type": "tree",
+   "x": 1050,
+   "y": 500,
+   "scale": 230,
+   "start": 3.0,
+   "dur": 2.2
+  },
+  {
+   "type": "person_walk",
+   "x": 1420,
+   "y": 545,
+   "scale": 190,
+   "start": 5.0,
+   "dur": 2.0,
+   "flip": -1
+  },
+  {
+   "type": "cat",
+   "x": 820,
+   "y": 620,
+   "scale": 130,
+   "start": 12.0,
+   "dur": 1.8,
+   "expr": "sleep"
+  },
+  {
+   "type": "person_wave",
+   "x": 1600,
+   "y": 530,
+   "scale": 180,
+   "start": 20.0,
+   "dur": 2.0
+  },
+  {
+   "type": "person_sleep",
+   "x": 960,
+   "y": 545,
+   "scale": 330,
+   "start": 30.0,
+   "dur": 2.6
+  },
+  {
+   "type": "clock",
+   "x": 300,
+   "y": 400,
+   "scale": 150,
+   "start": 40.0,
+   "dur": 2.0
+  },
+  {
+   "type": "book",
+   "x": 1620,
+   "y": 440,
+   "scale": 160,
+   "start": 46.0,
+   "dur": 2.0
+  }
+ ],
+ "sfx": {
+  "enabled": false
+ }
+}
