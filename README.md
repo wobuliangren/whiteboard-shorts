@@ -109,6 +109,64 @@ Subject fills ≥85% of frame width, no large empty areas; big high-contrast
 subtitle band; hook text present from frame 0; elements accumulate instead
 of clearing; smooth eased stroke drawing; end card with channel pointer.
 
+## Map mode (map_mode.py)
+
+Animated history/geography maps, same storyboard idea: stylised landmass
+with extruded relief shadow, region polygons that change colour on cue,
+eased camera push-in/pull-back/pan between per-scene keyframes, dashed
+routes that draw themselves with a travelling marker, place pins and
+labels appearing in sync with narration, hook text from frame 0, karaoke
+subtitle band, end card. One storyboard renders vertical 1080x1920
+(Shorts) or landscape 1920x1080 (`"landscape": true`, long-form insert).
+
+```bash
+python3 map_mode.py examples/sample-map-salt.json out.mp4
+```
+
+Maps are hand-authored stylised polygons in 0..100 coordinates — no
+third-party map tiles or boundary data, so no tile licence or attribution
+burden; frames carry a small "stylised map" note. Original code, written
+for this renderer; not derived from any third-party toolkit.
+
+## True-3D map mode (map3d_mode.py)
+
+A real 3D globe, software-rendered in original code (numpy + Pillow +
+ffmpeg, no game engine, no map tiles): the earth texture is NASA Blue
+Marble: Next Generation w/ Topography and Bathymetry (July 2004 MODIS
+true-colour satellite composite, shaded-relief terrain + ocean
+bathymetry baked in), shipped at 8192x4096 in `assets/` — licence and
+credit in `assets/CREDITS.md`, rebuild with
+`prepare_satellite_texture.py`. If the asset is missing (or the
+storyboard sets `"satellite": false`) it falls back to a hand-authored
+stylised texture painted in code. Every frame is ray-cast against a
+sphere with a perspective camera. The
+globe curves, the horizon bends, and the camera flies from whole-planet
+view down to a low oblique flyover. Diffuse sun shading, ocean sun glint,
+atmosphere rim/halo, and a drifting parallax cloud layer with soft
+shadows sell the altitude.
+
+Same storyboard idea, lat/lon coordinates: region polygons change colour
+on cue (territory / trade zones), routes are great-circle arcs above the
+surface that draw themselves with a travelling marker, place pins with
+name/year labels pop in sync with narration, hook text from frame 0,
+karaoke subtitle band, end card with synthetic-media disclosure. Camera
+keyframes per scene: `{lat, lon, alt, look_lat, look_lon, fov}` where
+`alt` is height in earth radii (2.3 = whole globe, 0.4 = low flyover);
+each scene eases from the previous camera. One storyboard renders
+vertical 1080x1920 (Shorts) or landscape 1920x1080 (`"landscape": true`,
+long-form opening insert).
+
+```bash
+python3 map3d_mode.py examples/sample-map3d-salt.json out.mp4
+```
+
+Frames carry a small "stylised 3D map" note; continent shapes are
+deliberately approximate and no modern country borders are drawn.
+Rendering is CPU ray-casting: a 55-second vertical Short takes roughly
+15–20 minutes on a small shared VM at the default `--scale=0.8` internal
+resolution (text overlays are drawn at full resolution). Suited to
+Shorts and short opening inserts, not full-length episodes.
+
 ## License
 
 GPL-3.0 — if you modify and redistribute, your version must stay open source.
