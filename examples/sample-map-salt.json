@@ -1,0 +1,407 @@
+{
+ "audio": "voice.wav",
+ "duration": 55,
+ "endcard": [
+  "The Sleeping Past",
+  "History for sleep, every day",
+  "AI voice and animation"
+ ],
+ "hook": "SALT HOUSES?",
+ "land": [
+  [
+   25.5,
+   3.5
+  ],
+  [
+   41.8,
+   0.6
+  ],
+  [
+   54.5,
+   0.0
+  ],
+  [
+   60.0,
+   12.1
+  ],
+  [
+   72.7,
+   14.4
+  ],
+  [
+   90.9,
+   16.2
+  ],
+  [
+   94.5,
+   38.2
+  ],
+  [
+   96.4,
+   61.8
+  ],
+  [
+   85.5,
+   79.4
+  ],
+  [
+   69.1,
+   85.3
+  ],
+  [
+   50.9,
+   91.2
+  ],
+  [
+   32.7,
+   94.1
+  ],
+  [
+   21.8,
+   89.7
+  ],
+  [
+   12.7,
+   82.4
+  ],
+  [
+   5.5,
+   64.7
+  ],
+  [
+   7.3,
+   47.1
+  ],
+  [
+   9.1,
+   32.4
+  ],
+  [
+   18.2,
+   17.6
+  ]
+ ],
+ "landscape": false,
+ "places": [
+  {
+   "name": "TAGHAZA",
+   "x": 27.3,
+   "y": 39.4,
+   "scene": 0,
+   "dx": 26,
+   "dy": -34
+  },
+  {
+   "name": "SAHARA",
+   "x": 58.2,
+   "y": 38.2,
+   "scene": 1,
+   "dx": -40,
+   "dy": -30,
+   "pin": false
+  },
+  {
+   "name": "TIMBUKTU",
+   "x": 30.9,
+   "y": 59.4,
+   "scene": 3,
+   "dx": 26,
+   "dy": -6
+  },
+  {
+   "name": "NIGER RIVER",
+   "x": 43.6,
+   "y": 64.7,
+   "scene": 3,
+   "dx": 10,
+   "dy": 18,
+   "pin": false
+  },
+  {
+   "name": "GOLD FIELDS",
+   "x": 20.0,
+   "y": 75.0,
+   "scene": 4,
+   "dx": -30,
+   "dy": 22,
+   "pin": false
+  },
+  {
+   "name": "ATLANTIC",
+   "x": 1.8,
+   "y": 50.0,
+   "scene": 0,
+   "dx": -10,
+   "dy": 0,
+   "pin": false
+  }
+ ],
+ "regions": [
+  {
+   "name": "Sahara",
+   "scene": 1,
+   "color": "#e8d29a",
+   "active_color": "#f2b544",
+   "polygon": [
+    [
+     7.3,
+     29.4
+    ],
+    [
+     21.8,
+     14.7
+    ],
+    [
+     43.6,
+     11.8
+    ],
+    [
+     61.8,
+     17.6
+    ],
+    [
+     80.0,
+     23.5
+    ],
+    [
+     92.7,
+     35.3
+    ],
+    [
+     90.9,
+     58.8
+    ],
+    [
+     69.1,
+     64.7
+    ],
+    [
+     40.0,
+     64.7
+    ],
+    [
+     18.2,
+     61.8
+    ],
+    [
+     7.3,
+     50.0
+    ]
+   ]
+  },
+  {
+   "name": "Mali / Sahel",
+   "scene": 4,
+   "color": "#cdb877",
+   "active_color": "#5d9c59",
+   "polygon": [
+    [
+     7.3,
+     61.8
+    ],
+    [
+     29.1,
+     61.8
+    ],
+    [
+     50.9,
+     64.7
+    ],
+    [
+     72.7,
+     67.6
+    ],
+    [
+     85.5,
+     79.4
+    ],
+    [
+     69.1,
+     85.3
+    ],
+    [
+     47.3,
+     88.2
+    ],
+    [
+     25.5,
+     85.3
+    ],
+    [
+     10.9,
+     76.5
+    ]
+   ]
+  },
+  {
+   "name": "Gold fields",
+   "scene": 4,
+   "color": "#c2a96b",
+   "active_color": "#e0a81c",
+   "polygon": [
+    [
+     12.7,
+     70.6
+    ],
+    [
+     27.3,
+     70.6
+    ],
+    [
+     36.4,
+     79.4
+    ],
+    [
+     30.9,
+     91.2
+    ],
+    [
+     18.2,
+     88.2
+    ],
+    [
+     12.7,
+     79.4
+    ]
+   ]
+  }
+ ],
+ "river": [
+  [
+   16.4,
+   76.5
+  ],
+  [
+   25.5,
+   70.6
+  ],
+  [
+   30.9,
+   59.4
+  ],
+  [
+   40.0,
+   60.3
+  ],
+  [
+   47.3,
+   73.5
+  ],
+  [
+   49.1,
+   85.3
+  ]
+ ],
+ "routes": [
+  {
+   "scene": 2,
+   "color": "#ffffff",
+   "label": "salt south",
+   "points": [
+    [
+     27.3,
+     39.4
+    ],
+    [
+     28.4,
+     47.1
+    ],
+    [
+     29.8,
+     54.1
+    ],
+    [
+     30.9,
+     59.4
+    ]
+   ]
+  },
+  {
+   "scene": 4,
+   "color": "#ffd23e",
+   "label": "gold north",
+   "points": [
+    [
+     20.0,
+     75.0
+    ],
+    [
+     25.5,
+     69.1
+    ],
+    [
+     30.9,
+     59.4
+    ],
+    [
+     32.4,
+     51.5
+    ],
+    [
+     29.5,
+     44.1
+    ],
+    [
+     27.3,
+     39.4
+    ]
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "camera": {
+    "cx": 34,
+    "cy": 42,
+    "zoom": 1.0
+   },
+   "dur": 10,
+   "subtitle": "In 1352, Ibn Battuta reached Taghaza, deep in the Sahara. Its houses and mosque were built from slabs of salt."
+  },
+  {
+   "camera": {
+    "cx": 42,
+    "cy": 36,
+    "zoom": 0.9
+   },
+   "dur": 8,
+   "subtitle": "Around it was sand, brackish water, and no trees. Yet gold dust changed hands there."
+  },
+  {
+   "camera": {
+    "cx": 30,
+    "cy": 50,
+    "zoom": 1.1
+   },
+   "dur": 9,
+   "subtitle": "Miners cut thick salt slabs, and each camel carried two of them south across the desert."
+  },
+  {
+   "camera": {
+    "cx": 36,
+    "cy": 58,
+    "zoom": 1.05
+   },
+   "dur": 8,
+   "subtitle": "Their destination was Timbuktu, near the Niger River, where desert caravans met river boats."
+  },
+  {
+   "camera": {
+    "cx": 32,
+    "cy": 62,
+    "zoom": 0.9
+   },
+   "dur": 10,
+   "subtitle": "Salt was scarce in the south, while gold came from fields farther south, so the two goods traded against each other."
+  },
+  {
+   "camera": {
+    "cx": 42,
+    "cy": 48,
+    "zoom": 0.78
+   },
+   "dur": 10,
+   "subtitle": "By the 1400s, Timbuktu flourished on this salt and gold trade. A town built of salt helped move an empire's wealth."
+  }
+ ]
+}
